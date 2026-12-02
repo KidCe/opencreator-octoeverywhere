@@ -55,7 +55,7 @@ def main():
     MoonrakerWebcamHelper.GetWebcamConfig = opencreator_cameras
     arguments = {
         "ServiceName": "oc-octoeverywhere",
-        "VirtualEnvPath": str(root / "venv"),
+        "VirtualEnvPath": str(Path(settings["python"]).parent.parent),
         "RepoRootFolder": settings["repo"],
         "LocalFileStoragePath": str(root / "storage"),
         "ConfigFolder": str(root / "config"),
